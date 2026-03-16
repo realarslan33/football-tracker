@@ -40,16 +40,16 @@ The core of this project utilizes a dual-model cascading approach. By leveraging
 
 ### 1. Sample Input Frame
 *The raw broadcast feed before processing.*
-![Input Frame](YOUR_IMAGE_LINK_HERE)
+![Input Frame](sample.png)
 
 ### 2. Phase 1: Initial Detection
 *Output after the first pre-trained model pass.*
-![Phase 1](YOUR_IMAGE_LINK_HERE)
+![Phase 1](v1.PNG)
 
 ### 3. Phase 2: Refined Classification
 *Enhanced detection using the v2 pre-trained model and custom annotations.*
-![Phase 2](YOUR_IMAGE_LINK_HERE)
+![Phase 2](v2.PNG)
 
 ### 4. Phase 3: ByteTrack Integration
 *Final result showing persistent tracking IDs and motion stability.*
-![Final Tracking](YOUR_IMAGE_LINK_HERE)
+![Final Tracking](bytetrack.PNG)
